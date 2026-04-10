@@ -1,4 +1,6 @@
-# React + Vite
+# Welcome to Mappa
+
+Really excited to walk you through the Mappa World
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
