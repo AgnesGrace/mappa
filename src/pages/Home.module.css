@@ -1,0 +1,88 @@
+.home {
+  height: 100vh;
+  padding: 1.5rem 3rem;
+  background-image:
+    linear-gradient(rgba(36, 42, 46, 0.9), rgba(36, 42, 46, 0.9)),
+    url("/bg.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+.home section {
+  display: flex;
+  flex-direction: column;
+  height: 85%;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  text-align: center;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 85%;
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tagline {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--color-gray--0);
+  font-weight: 700;
+}
+
+.home h1 {
+  font-size: 5.2rem;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.home h1 span {
+  color: var(--color-pry--2);
+}
+
+.home h2 {
+  font-size: 1.8rem;
+  color: var(--color-gray--1);
+  line-height: 1.7;
+}
+
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.secondary:link,
+.secondary:visited {
+  font-size: 1.6rem;
+  color: var(--color-gray--2);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.secondary:hover {
+  color: var(--color-sec--0);
+}
+
+@media (max-width: 896px) {
+  .tagline {
+    margin-top: 4rem;
+  }
+
+  .home h1 {
+    font-size: 3.2rem;
+  }
+}

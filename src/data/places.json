@@ -1,0 +1,173 @@
+{
+  "places": [
+    {
+      "placeName": "Olumo Rock",
+      "placeCity": "Abeokuta",
+      "country": "Nigeria",
+      "emoji": "🇳🇬",
+      "date": "2027-12-05T11:30:00.000Z",
+      "description": "Historic rock formation used as a fortress in ancient times.",
+      "position": {
+        "lat": 7.1608,
+        "lng": 3.3508
+      },
+      "id": 10023457
+    },
+    {
+      "placeName": "Lekki Conservation Centre",
+      "placeCity": "Lagos",
+      "country": "Nigeria",
+      "emoji": "🇳🇬",
+      "date": "2027-12-10T09:15:00.000Z",
+      "description": "Nature reserve famous for its long canopy walkway.",
+      "position": {
+        "lat": 6.4426,
+        "lng": 3.5355
+      },
+      "id": 10023458
+    },
+    {
+      "placeName": "Yankari National Park",
+      "placeCity": "Bauchi",
+      "country": "Nigeria",
+      "emoji": "🇳🇬",
+      "date": "2027-12-15T14:45:00.000Z",
+      "description": "Popular wildlife park known for elephants and warm springs.",
+      "position": {
+        "lat": 9.75,
+        "lng": 10.5
+      },
+      "id": 10023459
+    },
+    {
+      "placeName": "Shibuya Crossing",
+      "placeCity": "Tokyo",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2027-03-05T14:12:45.123Z",
+      "description": "One of the busiest pedestrian crossings in the world.",
+      "position": {
+        "lat": 35.6595,
+        "lng": 139.7005
+      },
+      "id": 23456781
+    },
+    {
+      "placeName": "Eiffel Tower",
+      "placeCity": "Paris",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2027-04-18T11:45:22.456Z",
+      "description": "Iconic iron tower with stunning city views.",
+      "position": {
+        "lat": 48.8584,
+        "lng": 2.2945
+      },
+      "id": 34567812
+    },
+    {
+      "placeName": "Central Park",
+      "placeCity": "New York",
+      "country": "USA",
+      "emoji": "🇺🇸",
+      "date": "2027-05-10T08:30:10.789Z",
+      "description": "A large urban park in the heart of Manhattan.",
+      "position": {
+        "lat": 40.7851,
+        "lng": -73.9683
+      },
+      "id": 45678923
+    },
+    {
+      "placeName": "Sydney Opera House",
+      "placeCity": "Sydney",
+      "country": "Australia",
+      "emoji": "🇦🇺",
+      "date": "2027-06-22T19:55:33.210Z",
+      "description": "Famous performing arts center with unique architecture.",
+      "position": {
+        "lat": -33.8568,
+        "lng": 151.2153
+      },
+      "id": 56789134
+    },
+    {
+      "placeName": "Brandenburg Gate",
+      "placeCity": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "description": "Historic monument and symbol of unity.",
+      "position": {
+        "lat": 52.5163,
+        "lng": 13.3777
+      },
+      "id": 98443197
+    },
+    {
+      "placeName": "Table Mountain",
+      "placeCity": "Cape Town",
+      "country": "South Africa",
+      "emoji": "🇿🇦",
+      "date": "2027-07-14T16:20:05.678Z",
+      "description": "Flat-topped mountain with panoramic views.",
+      "position": {
+        "lat": -33.9628,
+        "lng": 18.4098
+      },
+      "id": 67891245
+    },
+    {
+      "placeName": "Christ the Redeemer",
+      "placeCity": "Rio de Janeiro",
+      "country": "Brazil",
+      "emoji": "🇧🇷",
+      "date": "2027-08-09T13:10:44.901Z",
+      "description": "Famous statue overlooking the city.",
+      "position": {
+        "lat": -22.9519,
+        "lng": -43.2105
+      },
+      "id": 78912356
+    },
+    {
+      "placeName": "CN Tower",
+      "placeCity": "Toronto",
+      "country": "Canada",
+      "emoji": "🇨🇦",
+      "date": "2027-09-01T10:05:55.321Z",
+      "description": "Tall communications tower with observation decks.",
+      "position": {
+        "lat": 43.6426,
+        "lng": -79.3871
+      },
+      "id": 89123467
+    },
+    {
+      "placeName": "Burj Khalifa",
+      "placeCity": "Dubai",
+      "country": "UAE",
+      "emoji": "🇦🇪",
+      "date": "2027-10-11T21:40:12.654Z",
+      "description": "The tallest building in the world.",
+      "position": {
+        "lat": 25.1972,
+        "lng": 55.2744
+      },
+      "id": 91234578
+    },
+    {
+      "placeName": "Colosseum",
+      "placeCity": "Rome",
+      "country": "Italy",
+      "emoji": "🇮🇹",
+      "date": "2027-11-25T07:15:30.987Z",
+      "description": "Ancient Roman amphitheater.",
+      "position": {
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "id": 92345689
+    }
+  ]
+}
